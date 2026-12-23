@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidade | Guedes Soluções</title>
+<!-- Protótipo: tirar esta linha só quando o texto for aprovado pela Guedes. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" href="imagens/icone.png">
+<link rel="stylesheet" href="estilo.css?v=31">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="index.html"><img src="imagens/logo.webp" width="668" height="225" alt="Guedes, início"></a>
+  <a class="botao" href="index.html">Voltar ao site</a>
+</header>
+
+<main class="documento">
+  <h1>Política de privacidade</h1>
+  <p>Texto de 23 de dezembro de 2026.</p>
+
+  <h2>Quem responde pelos dados</h2>
+  <p>Guedes Engenharia LTDA, CNPJ 45.362.296/0001-29, que se apresenta como Guedes Soluções, em Anápolis, Goiás.</p>
+  <p>Para falar sobre os seus dados, use o contato da Guedes no fim desta página.</p>
+
+  <h2>O que você escreve no pedido</h2>
+  <p>O formulário pede os serviços, o nome da sua empresa, a cidade e uma descrição do que você precisa. O site só junta essas informações em um texto, no seu próprio aparelho. Nada é gravado no site nem enviado sozinho.</p>
+  <p>O pedido só chega à Guedes quando você mesmo toca em enviar no WhatsApp. A partir daí, a Guedes recebe também o seu número. Se você escrever por e-mail, ela recebe o seu endereço.</p>
+
+  <h2>Para que a Guedes usa o pedido</h2>
+  <p>Para responder ao seu contato e preparar o orçamento que você pediu.</p>
+
+  <h2>Cookies e estatísticas</h2>
+  <p>Este site não usa cookies, não mede visitas e não tem anúncios.</p>
+
+  <h2>Outras empresas envolvidas</h2>
+  <p>O site é um protótipo preparado para ficar hospedado no GitHub Pages. O GitHub registra o endereço de internet (IP) de quem visita, por segurança. A <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">política do GitHub</a> explica como.</p>
+  <p>Se você enviar o pedido pelo WhatsApp, vale também a <a href="https://www.whatsapp.com/legal/privacy-policy" target="_blank" rel="noopener">política do WhatsApp</a>.</p>
+
+  <h2>Seus direitos</h2>
+  <p>A Lei Geral de Proteção de Dados (Lei 13.709/2018) permite que você peça à Guedes, a qualquer momento:</p>
+  <ul>
+    <li>a confirmação de que ela tem dados seus, e o acesso a eles;</li>
+    <li>a correção de dados errados ou desatualizados;</li>
+    <li>o bloqueio ou a eliminação de dados desnecessários ou tratados fora da lei;</li>
+    <li>a portabilidade dos seus dados;</li>
+    <li>a informação sobre com quem eles foram compartilhados;</li>
+    <li>a eliminação dos dados tratados com o seu consentimento, e a retirada desse consentimento.</li>
+  </ul>
+  <p>Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+
+  <h2>Mudanças neste texto</h2>
+  <p>Se algo mudar, a nova versão aparece nesta página, com a data.</p>
+</main>
+
+<footer class="rodape">
+  <img src="imagens/logo-completa.webp" width="1004" height="338" alt="Guedes, Engenharia e Segurança do Trabalho">
+  <div class="rodape-colunas">
+    <div>
+      <h2>Empresa</h2>
+      <p>Guedes Soluções</p>
+      <p>Guedes Engenharia LTDA</p>
+      <p>CNPJ <span class="cnpj">45.362.296/0001-29</span></p>
+      <p>Avenida Brasil, Quadra 64, Lote 6, Bairro de Lourdes, Anápolis, GO</p>
+    </div>
+    <div>
+      <h2>Contato</h2>
+      <p>WhatsApp: <span data-canal="whatsapp">a confirmar</span></p>
+      <p>E-mail: <span data-canal="email">a confirmar</span></p>
+      <p>Horário: <span data-canal="horario">a confirmar</span></p>
+    </div>
+    <nav aria-label="Informações legais">
+      <h2>Informações</h2>
+      <p><a href="privacidade.html">Política de privacidade</a></p>
+      <p><a href="termos.html">Termos de uso</a></p>
+    </nav>
+  </div>
+  <p class="rodape-nota">© 2026 Guedes Soluções</p>
+</footer>
+
+<script src="dados.js?v=31"></script>
+<script>
+  document.querySelectorAll("[data-canal]").forEach((e) => {
+    const valor = (window.GUEDES || {})[e.dataset.canal];
+    if (!valor) return;
+    e.textContent = e.dataset.canal === "whatsapp" ? String(valor).replace(/\D/g, "").replace(/^55(\d\d)(\d+)(\d{4})$/, "($1) $2-$3") : valor;
+  });
+</script>
+</body>
+</html>

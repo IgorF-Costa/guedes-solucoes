@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Termos de uso | Guedes Soluções</title>
+<!-- Protótipo: tirar esta linha só quando o texto for aprovado pela Guedes. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" href="imagens/icone.png">
+<link rel="stylesheet" href="estilo.css?v=31">
+</head>
+<body>
+<header class="topo">
+  <a class="marca" href="index.html"><img src="imagens/logo.webp" width="668" height="225" alt="Guedes, início"></a>
+  <a class="botao" href="index.html">Voltar ao site</a>
+</header>
+
+<main class="documento">
+  <h1>Termos de uso</h1>
+  <p>Texto de 23 de dezembro de 2026.</p>
+
+  <h2>Para que serve este site</h2>
+  <p>Para apresentar a Guedes Soluções e os serviços dela a outras empresas. Nenhuma compra é feita aqui.</p>
+
+  <h2>Pedido de orçamento</h2>
+  <p>O pedido montado no site é um primeiro contato. Ele não é um contrato e não obriga ninguém. Preço, prazo e condições valem só depois de combinados diretamente com a Guedes.</p>
+
+  <h2>Serviços</h2>
+  <p>A lista de serviços é informativa. A Guedes confirma, em cada pedido, se atende aquele serviço e aquela cidade.</p>
+
+  <h2>Imagens</h2>
+  <p>As cenas de trabalho são ilustrações geradas por inteligência artificial. Não mostram obras, clientes nem equipe da empresa.</p>
+
+  <h2>Marca e conteúdo</h2>
+  <p>O nome e a logo da Guedes não podem ser usados sem autorização da empresa.</p>
+
+  <h2>Links para outros sites</h2>
+  <p>O WhatsApp e os outros endereços que este site abre têm regras próprias.</p>
+
+  <h2>Dados pessoais</h2>
+  <p>Estão explicados na <a href="privacidade.html">política de privacidade</a>.</p>
+
+  <h2>Quem responde pelo site</h2>
+  <p>Guedes Engenharia LTDA, CNPJ 45.362.296/0001-29, Avenida Brasil, Quadra 64, Lote 6, Bairro de Lourdes, Anápolis, Goiás.</p>
+</main>
+
+<footer class="rodape">
+  <img src="imagens/logo-completa.webp" width="1004" height="338" alt="Guedes, Engenharia e Segurança do Trabalho">
+  <div class="rodape-colunas">
+    <div>
+      <h2>Empresa</h2>
+      <p>Guedes Soluções</p>
+      <p>Guedes Engenharia LTDA</p>
+      <p>CNPJ <span class="cnpj">45.362.296/0001-29</span></p>
+      <p>Avenida Brasil, Quadra 64, Lote 6, Bairro de Lourdes, Anápolis, GO</p>
+    </div>
+    <div>
+      <h2>Contato</h2>
+      <p>WhatsApp: <span data-canal="whatsapp">a confirmar</span></p>
+      <p>E-mail: <span data-canal="email">a confirmar</span></p>
+      <p>Horário: <span data-canal="horario">a confirmar</span></p>
+    </div>
+    <nav aria-label="Informações legais">
+      <h2>Informações</h2>
+      <p><a href="privacidade.html">Política de privacidade</a></p>
+      <p><a href="termos.html">Termos de uso</a></p>
+    </nav>
+  </div>
+  <p class="rodape-nota">© 2026 Guedes Soluções</p>
+</footer>
+
+<script src="dados.js?v=31"></script>
+<script>
+  document.querySelectorAll("[data-canal]").forEach((e) => {
+    const valor = (window.GUEDES || {})[e.dataset.canal];
+    if (!valor) return;
+    e.textContent = e.dataset.canal === "whatsapp" ? String(valor).replace(/\D/g, "").replace(/^55(\d\d)(\d+)(\d{4})$/, "($1) $2-$3") : valor;
+  });
+</script>
+</body>
+</html>

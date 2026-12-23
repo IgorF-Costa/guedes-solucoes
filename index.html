@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guedes Soluções | Engenharia e manutenção industrial</title>
+<meta name="description" content="Engenharia, manutenção, montagem e instalações para empresas.">
+<!-- Protótipo: tirar esta linha só quando o site for publicado. -->
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/png" href="imagens/icone.png">
+<link rel="preload" href="fontes/inter-latin.woff2" as="font" type="font/woff2" media="(min-width: 761px)" crossorigin>
+<link rel="preload" href="fontes/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="estilo.css?v=31">
+<script>
+  (() => {
+    const c = document.documentElement.classList;
+    c.add("js");
+    // quem volta da página de privacidade ou de termos não vê o carregamento de novo
+    const voltou = document.referrer.startsWith(location.origin) && /(privacidade|termos)\.html/.test(document.referrer);
+    if (voltou || matchMedia("(prefers-reduced-motion: reduce)").matches) return c.add("pronto");
+    c.add("carregando");
+    // se algo falhar, a página abre assim mesmo
+    setTimeout(() => { c.remove("carregando"); c.add("pronto"); }, 8000);
+  })();
+</script>
+</head>
+<body>
+<div class="carga" id="carga" aria-hidden="true">
+  <div class="carga-marca"><img src="imagens/logo-completa.webp" width="1004" height="338" alt=""><img src="imagens/logo-completa.webp" width="1004" height="338" alt=""></div>
+  <p class="carga-conta"><span>Guedes Soluções</span><b id="carga-numero">0%</b></p>
+</div>
+
+<a class="pular" href="#servicos">Ir para os serviços</a>
+
+<header class="topo">
+  <a class="marca" href="#inicio"><img src="imagens/logo.webp" width="668" height="225" alt="Guedes, início"></a>
+  <nav class="menu" id="menu" aria-label="Principal">
+    <a href="#servicos">Serviços</a>
+    <a href="#responsavel">Responsável</a>
+    <a href="#contato">Contato</a>
+  </nav>
+  <button class="abre-menu" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<main>
+  <!-- 1. INÍCIO -->
+  <section class="inicio" id="inicio">
+    <div class="cena"><img src="imagens/banner.webp" srcset="imagens/banner-900.webp 900w, imagens/banner.webp 1672w" sizes="(max-width: 1000px) 230vw, 100vw" width="1672" height="941" alt="Ilustração: dois profissionais de capacete em uma área industrial" fetchpriority="high"></div>
+    <div class="inicio-texto">
+      <h1><span class="linha"><span>Engenharia e</span></span> <span class="linha"><span class="cor">manutenção industrial</span></span></h1>
+      <p>Serviços para empresas: máquinas, montagem, elétrica, climatização e prevenção contra incêndio.</p>
+      <a class="botao" href="#servicos">Ver serviços</a>
+    </div>
+  </section>
+
+  <!-- 2. SERVIÇOS -->
+  <section class="servicos" id="servicos">
+    <div class="abertura">
+      <h2>Serviços para <span class="cor">a sua empresa</span></h2>
+      <p>Para instalar um equipamento novo, montar uma área industrial ou manter funcionando o que a sua empresa já tem.</p>
+    </div>
+
+    <div class="carrossel" id="carrossel" role="group" aria-roledescription="carrossel" aria-label="Serviços com foto">
+      <div class="trilho" id="trilho">
+        <article class="peca" data-servico="Instalação e manutenção elétrica">
+          <div class="quadro"><img class="foco-topo" src="imagens/eletrica.webp" srcset="imagens/eletrica-900.webp 900w, imagens/eletrica.webp 1448w" sizes="(max-width: 760px) 84vw, 60vw" width="1448" height="1086" draggable="false" alt="Ilustração: profissional diante de painéis elétricos em uma área industrial"></div>
+          <div class="legenda">
+            <h3>Instalação e manutenção elétrica</h3>
+            <p>Fiação, cabos e iluminação. Instalação nova, mudança ou conserto da que a sua empresa já usa.</p>
+          </div>
+        </article>
+        <article class="peca" data-servico="Manutenção de máquinas">
+          <div class="quadro"><img src="imagens/maquinas.webp" srcset="imagens/maquinas-900.webp 900w, imagens/maquinas.webp 1448w" sizes="(max-width: 760px) 84vw, 60vw" width="1448" height="1086" draggable="false" alt="Ilustração: manutenção de uma máquina em uma linha industrial"></div>
+          <div class="legenda">
+            <h3>Manutenção de máquinas</h3>
+            <p>Manutenção e conserto de máquinas de uso geral e de fábricas de alimentos, bebidas e fumo.</p>
+          </div>
+        </article>
+        <article class="peca" data-servico="Instalação e montagem industrial">
+          <div class="quadro"><img class="foco-topo" src="imagens/montagem.webp" srcset="imagens/montagem-900.webp 900w, imagens/montagem.webp 1448w" sizes="(max-width: 760px) 84vw, 60vw" width="1448" height="1086" draggable="false" alt="Ilustração: montagem de estrutura e equipamento industrial"></div>
+          <div class="legenda">
+            <h3>Instalação e montagem</h3>
+            <p>Instalação de máquinas e equipamentos, e montagem de áreas industriais, incluindo as tubulações.</p>
+          </div>
+        </article>
+        <article class="peca" data-servico="Climatização, ventilação e refrigeração">
+          <div class="quadro"><img src="imagens/climatizacao.webp" srcset="imagens/climatizacao-900.webp 900w, imagens/climatizacao.webp 1448w" sizes="(max-width: 760px) 84vw, 60vw" width="1448" height="1086" draggable="false" alt="Ilustração: profissional observa dutos e equipamento central de climatização"></div>
+          <div class="legenda">
+            <h3>Climatização e refrigeração</h3>
+            <p>Ar condicionado central, ventilação, exaustão e refrigeração. Instalação, manutenção e conserto.</p>
+          </div>
+        </article>
+        <article class="peca" data-servico="Prevenção contra incêndio">
+          <div class="quadro"><img src="imagens/incendio.webp" srcset="imagens/incendio-900.webp 900w, imagens/incendio.webp 1448w" sizes="(max-width: 760px) 84vw, 60vw" width="1448" height="1086" draggable="false" alt="Ilustração: tubulação vermelha, bomba e chuveiros automáticos contra incêndio"></div>
+          <div class="legenda">
+            <h3>Prevenção contra incêndio</h3>
+            <p>Instalação, mudança, manutenção e conserto do sistema de prevenção contra incêndio do seu prédio.</p>
+          </div>
+        </article>
+      </div>
+      <div class="comando" id="comando" hidden>
+        <button type="button" class="seta" id="anterior" aria-label="Serviço anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 5.5 8 12l6.5 6.5"/></svg></button>
+        <div class="marcas" id="marcas"></div>
+        <button type="button" class="seta" id="proximo" aria-label="Próximo serviço"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 5.5 16 12l-6.5 6.5"/></svg></button>
+      </div>
+    </div>
+
+    <!-- Estes ainda não têm foto. Quando ela chegar, o nome entra em dados.js e o serviço passa para o carrossel. -->
+    <div class="outros" id="outros">
+      <div class="outros-texto">
+        <h3>Outros <span class="cor">serviços</span></h3>
+        <p>Para o prédio e para a equipe da sua empresa. Toque em um deles para colocar no seu pedido.</p>
+      </div>
+      <div class="outros-lista">
+        <a class="pedir" href="#contato" data-servico="Elevadores, escadas e esteiras rolantes" data-foto="elevadores">
+          <h4>Elevadores e esteiras</h4>
+          <p>Instalação, manutenção e conserto de elevadores, escadas rolantes e esteiras rolantes.</p>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="pedir" href="#contato" data-servico="Tratamento térmico, acústico ou de vibração" data-foto="calor">
+          <h4>Calor, ruído e vibração</h4>
+          <p>Tratamento de ambientes para diminuir o calor, o barulho ou a vibração.</p>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="pedir" href="#contato" data-servico="Pintura de edifícios" data-foto="pintura">
+          <h4>Pintura de edifícios</h4>
+          <p>Pintura por dentro e por fora, em prédios de qualquer tipo.</p>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <a class="pedir" href="#contato" data-servico="Treinamento profissional e gerencial" data-foto="treinamento">
+          <h4>Treinamento</h4>
+          <p>Treinamento profissional para a equipe e gerencial para quem lidera.</p>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. RESPONSÁVEL -->
+  <section class="responsavel" id="responsavel">
+    <div class="quadro retrato vaga" data-vaga="responsavel" data-alt="Retrato da pessoa responsável pela Guedes"><svg viewBox="0 0 120 120" aria-hidden="true"><path d="M24 60a36 36 0 0 1 72 0zM14 60h92v9H14zM34 74h52a26 26 0 0 1-52 0zM8 120a34 34 0 0 1 34-20h36a34 34 0 0 1 34 20z"/></svg><p>Retrato</p><small>Foto real a receber, 1200 × 1500</small></div>
+    <div class="responsavel-texto">
+      <h2>Quem responde <span class="cor">pela Guedes</span></h2>
+      <div class="pessoa">
+        <h3>Responsável pela empresa</h3>
+        <p>Responde pela Guedes Soluções.</p>
+      </div>
+      <div class="pessoa">
+        <h3>Responsável técnico</h3>
+        <p>Responde pela parte técnica dos serviços.</p>
+      </div>
+      <div class="pessoa">
+        <h3>Certificações</h3>
+        <p>Documentos e registros da empresa e da equipe técnica.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. CONTATO -->
+  <section class="contato" id="contato">
+    <div class="abertura"><h2>Monte <span class="cor">o seu pedido</span></h2></div>
+    <form class="pedido" id="pedido">
+      <fieldset>
+        <legend>O que a sua empresa precisa</legend>
+        <div class="escolhas" id="escolhas"></div>
+      </fieldset>
+      <div class="campos">
+        <label>Sua empresa<input name="empresa" autocomplete="organization"></label>
+        <label>Cidade<input name="cidade" autocomplete="address-level2"></label>
+        <label class="inteiro">Conte o que está acontecendo<textarea name="detalhe" rows="4"></textarea></label>
+      </div>
+    </form>
+    <div class="saida">
+      <h3>Seu pedido</h3>
+      <p class="previa" id="previa">Marque um serviço para começar.</p>
+      <a class="botao zap" id="enviar-whatsapp" href="https://wa.me/" target="_blank" rel="noopener">Enviar no WhatsApp</a>
+      <p class="guarda">O que você escreve aqui não fica guardado no site. Veja a <a href="privacidade.html">política de privacidade</a>.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="rodape">
+  <img src="imagens/logo-completa.webp" width="1004" height="338" alt="Guedes, Engenharia e Segurança do Trabalho">
+  <div class="rodape-colunas">
+    <div>
+      <h2>Empresa</h2>
+      <p>Guedes Soluções</p>
+      <p>Guedes Engenharia LTDA</p>
+      <p>CNPJ <span class="cnpj">45.362.296/0001-29</span></p>
+      <p>Avenida Brasil, Quadra 64, Lote 6, Bairro de Lourdes, Anápolis, GO</p>
+    </div>
+    <div>
+      <h2>Contato</h2>
+      <p>WhatsApp: <span data-canal="whatsapp">a confirmar</span></p>
+      <p>E-mail: <span data-canal="email">a confirmar</span></p>
+      <p>Horário: <span data-canal="horario">a confirmar</span></p>
+    </div>
+    <nav aria-label="Informações legais">
+      <h2>Informações</h2>
+      <p><a href="privacidade.html">Política de privacidade</a></p>
+      <p><a href="termos.html">Termos de uso</a></p>
+    </nav>
+  </div>
+  <p class="rodape-nota">© 2026 Guedes Soluções</p>
+</footer>
+
+<a class="flutua" id="whatsapp-flutuante" href="https://wa.me/" target="_blank" rel="noopener" aria-label="Chamar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<script src="dados.js?v=31"></script>
+<script src="site.js?v=31"></script>
+</body>
+</html>
