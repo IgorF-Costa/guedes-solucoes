@@ -156,15 +156,15 @@ h1 .linha > span { display: block; }
 .outros-texto h3 { font-size: var(--grande); line-height: 1.04; letter-spacing: -0.035em; }
 .outros-texto p { max-width: 26ch; margin-top: 1.25rem; }
 .outros-lista { display: grid; gap: 0.6rem; }
-.pedir { position: relative; isolation: isolate; overflow: hidden; display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 7fr) auto; gap: clamp(1rem, 2vw, 2.5rem); align-items: center; min-height: clamp(5.5rem, 6vw, 9rem); padding: 1rem clamp(1.1rem, 1.6vw, 2rem); text-decoration: none; background: var(--tinta-2); border-radius: var(--raio); }
+.pedir { position: relative; isolation: isolate; overflow: hidden; display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 7fr); gap: clamp(1rem, 2vw, 2.5rem); align-items: center; min-height: clamp(5.5rem, 6vw, 9rem); padding: 1rem clamp(1.1rem, 1.6vw, 2rem); text-decoration: none; background: var(--tinta-2); border-radius: var(--raio); }
 .pedir::before { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--destaque); opacity: 0; transition: opacity 0.25s ease; }
 .pedir h4, .peca h4 { font-size: var(--medio); }
 .pedir p { font-size: var(--pequeno); }
 .pedir h4, .pedir p { transition: color 0.25s; }
-.pedir svg { width: clamp(2.75rem, 3vw, 4rem); padding: 0.7rem; fill: none; stroke: var(--tinta); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; background: var(--destaque); border-radius: 50%; transition: transform 0.5s var(--saida), background-color 0.25s; }
-.pedir:hover, .pedir:focus-visible { color: var(--tinta); }
-.pedir:hover::before, .pedir:focus-visible::before { opacity: 1; }
-.pedir:hover svg, .pedir:focus-visible svg { background: #fff; transform: translateX(0.25rem); }
+.pedir:focus-visible { color: var(--tinta); }
+.pedir:focus-visible::before { opacity: 1; }
+/* o amarelo de passar o mouse fica só no computador: no celular não existe passar o dedo */
+@media (hover: hover) { .pedir:hover { color: var(--tinta); } .pedir:hover::before { opacity: 1; } }
 
 /* 3. responsável: painel escuro */
 .responsavel {
@@ -320,9 +320,8 @@ legend { padding: 0; }
   .marca-servico { width: 2rem; }
   .outros { gap: 1.5rem; margin-inline: 0.625rem; padding: 2.25rem 1.25rem 1.25rem; }
   .outros-texto p { margin-top: 0.75rem; }
-  .pedir { grid-template-columns: minmax(0, 1fr) auto; gap: 0.25rem 1rem; padding: 1.1rem; }
+  .pedir { grid-template-columns: minmax(0, 1fr); gap: 0.25rem 1rem; padding: 1.1rem; }
   .pedir p { grid-row: 2; }
-  .pedir svg { grid-area: 1 / 2 / 3 / 3; }
 
 
   .responsavel { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; margin-inline: 0.625rem; padding: 2.25rem 1.25rem 1.25rem; }
